@@ -1,6 +1,6 @@
 ﻿namespace admin1
 {
-    partial class Form1
+    partial class Login
     {
         /// <summary>
         /// Required designer variable.
@@ -61,7 +61,7 @@
             // 
             // txtusername
             // 
-            this.txtusername.Location = new System.Drawing.Point(224, 74);
+            this.txtusername.Location = new System.Drawing.Point(147, 74);
             this.txtusername.Name = "txtusername";
             this.txtusername.Size = new System.Drawing.Size(100, 20);
             this.txtusername.TabIndex = 2;
@@ -69,15 +69,16 @@
             // 
             // txtpassword
             // 
-            this.txtpassword.Location = new System.Drawing.Point(224, 132);
+            this.txtpassword.Location = new System.Drawing.Point(147, 132);
             this.txtpassword.Name = "txtpassword";
+            this.txtpassword.PasswordChar = '*';
             this.txtpassword.Size = new System.Drawing.Size(100, 20);
             this.txtpassword.TabIndex = 3;
             this.txtpassword.TextChanged += new System.EventHandler(this.txtpassword_TextChanged);
             // 
             // btnlogin
             // 
-            this.btnlogin.Location = new System.Drawing.Point(145, 270);
+            this.btnlogin.Location = new System.Drawing.Point(84, 225);
             this.btnlogin.Name = "btnlogin";
             this.btnlogin.Size = new System.Drawing.Size(75, 23);
             this.btnlogin.TabIndex = 4;
@@ -87,7 +88,7 @@
             // 
             // btnregister
             // 
-            this.btnregister.Location = new System.Drawing.Point(319, 270);
+            this.btnregister.Location = new System.Drawing.Point(238, 225);
             this.btnregister.Name = "btnregister";
             this.btnregister.Size = new System.Drawing.Size(75, 23);
             this.btnregister.TabIndex = 5;
@@ -125,7 +126,7 @@
             this.btnlibrarian.UseVisualStyleBackColor = true;
             this.btnlibrarian.Click += new System.EventHandler(this.btnlibrarian_Click);
             // 
-            // Form1
+            // Login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -139,7 +140,7 @@
             this.Controls.Add(this.txtusername);
             this.Controls.Add(this.lblpassword);
             this.Controls.Add(this.lblusername);
-            this.Name = "Form1";
+            this.Name = "Login";
             this.Text = "Login Panel";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);

@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace admin1
 {
-    public partial class Form1 : Form
+    public partial class Login : Form
     {
-        public Form1()
+        public Login()
         {
             InitializeComponent();
         }
@@ -44,7 +44,17 @@ namespace admin1
 
         private void btnlogin_Click(object sender, EventArgs e)
         {
-
+            if (txtusername.Text == "admin" && txtpassword.Text == "password")
+            {
+                MessageBox.Show("Login successful!");
+                // Proceed to the next form or functionality
+                Dashboard form1 = new Dashboard();
+                form1.ShowDialog();
+            }
+            else
+            {
+                MessageBox.Show("Invalid username or password.");
+            }
         }
 
         private void btnregister_Click(object sender, EventArgs e)
