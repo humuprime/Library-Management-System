@@ -44,7 +44,7 @@ namespace admin1
 
         private void btnlogin_Click(object sender, EventArgs e)
         {
-            if (txtusername.Text == "admin" && txtpassword.Text == "password")
+            if (txtusername.Text == "admin" && txtpassword.Text == "123")
             {
                 MessageBox.Show("Login successful!");
                 // Proceed to the next form or functionality
@@ -57,24 +57,5 @@ namespace admin1
             }
         }
 
-        private void btnregister_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnadmin_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnmember_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnlibrarian_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }

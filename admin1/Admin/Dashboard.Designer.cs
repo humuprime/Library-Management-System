@@ -90,6 +90,7 @@
             this.btnmanagecategories.TabIndex = 4;
             this.btnmanagecategories.Text = "Manage Categories";
             this.btnmanagecategories.UseVisualStyleBackColor = true;
+            this.btnmanagecategories.Click += new System.EventHandler(this.btnmanagecategories_Click);
             // 
             // btnadduser
             // 

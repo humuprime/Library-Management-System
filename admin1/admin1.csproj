@@ -46,42 +46,69 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Dashboard.cs">
+    <Compile Include="Admin\Dashboard.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Dashboard.Designer.cs">
+    <Compile Include="Admin\Dashboard.Designer.cs">
       <DependentUpon>Dashboard.cs</DependentUpon>
     </Compile>
-    <Compile Include="Update Book.cs">
+    <Compile Include="Admin\Delete Book.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Update Book.Designer.cs">
+    <Compile Include="Admin\Delete Book.Designer.cs">
+      <DependentUpon>Delete Book.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Manage Book Categories.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\Manage Book Categories.Designer.cs">
+      <DependentUpon>Manage Book Categories.cs</DependentUpon>
+    </Compile>
+    <Compile Include="studentdashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="studentdashboard.Designer.cs">
+      <DependentUpon>studentdashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Update Book.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\Update Book.Designer.cs">
       <DependentUpon>Update Book.cs</DependentUpon>
     </Compile>
-    <Compile Include="Add Book.cs">
+    <Compile Include="Admin\Add Book.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Add Book.Designer.cs">
+    <Compile Include="Admin\Add Book.Designer.cs">
       <DependentUpon>Add Book.cs</DependentUpon>
     </Compile>
-    <Compile Include="Login.cs">
+    <Compile Include="Admin\Login.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Login.Designer.cs">
+    <Compile Include="Admin\Login.Designer.cs">
       <DependentUpon>Login.cs</DependentUpon>
     </Compile>
-    <Compile Include="Program.cs" />
+    <Compile Include="Admin\Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Dashboard.resx">
+    <EmbeddedResource Include="Admin\Dashboard.resx">
       <DependentUpon>Dashboard.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Update Book.resx">
+    <EmbeddedResource Include="Admin\Delete Book.resx">
+      <DependentUpon>Delete Book.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\Manage Book Categories.resx">
+      <DependentUpon>Manage Book Categories.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="studentdashboard.resx">
+      <DependentUpon>studentdashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\Update Book.resx">
       <DependentUpon>Update Book.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Add Book.resx">
+    <EmbeddedResource Include="Admin\Add Book.resx">
       <DependentUpon>Add Book.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Login.resx">
+    <EmbeddedResource Include="Admin\Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
@@ -105,6 +132,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Student\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

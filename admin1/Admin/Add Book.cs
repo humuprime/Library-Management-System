@@ -11,24 +11,30 @@ using System.Windows.Forms;
 
 namespace admin1
 {
-    public partial class Form2 : Form
+    public partial class addbook : Form
     {
-        public Form2()
+        public addbook()
         {
             InitializeComponent();
         }
 
         private void btnnext_Click(object sender, EventArgs e)
         {
-            Form1 form1 = new Form1();
-            form1.ShowDialog();
+            updatebook UPDATE = new updatebook();
+            UPDATE.ShowDialog();
         }
 
         private void btnback_Click(object sender, EventArgs e)
         {
             this.Close();
-            Form2 frm = new Form2();
-            frm.Show();    
+            Dashboard frm = new Dashboard();
+            frm.Show();  
+            
+        }
+
+        private void lblbooktitle_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

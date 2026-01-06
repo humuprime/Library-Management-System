@@ -33,10 +33,6 @@
             this.txtusername = new System.Windows.Forms.TextBox();
             this.txtpassword = new System.Windows.Forms.TextBox();
             this.btnlogin = new System.Windows.Forms.Button();
-            this.btnregister = new System.Windows.Forms.Button();
-            this.btnadmin = new System.Windows.Forms.Button();
-            this.btnmember = new System.Windows.Forms.Button();
-            this.btnlibrarian = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lblusername
@@ -78,7 +74,7 @@
             // 
             // btnlogin
             // 
-            this.btnlogin.Location = new System.Drawing.Point(84, 225);
+            this.btnlogin.Location = new System.Drawing.Point(172, 270);
             this.btnlogin.Name = "btnlogin";
             this.btnlogin.Size = new System.Drawing.Size(75, 23);
             this.btnlogin.TabIndex = 4;
@@ -86,55 +82,11 @@
             this.btnlogin.UseVisualStyleBackColor = true;
             this.btnlogin.Click += new System.EventHandler(this.btnlogin_Click);
             // 
-            // btnregister
-            // 
-            this.btnregister.Location = new System.Drawing.Point(238, 225);
-            this.btnregister.Name = "btnregister";
-            this.btnregister.Size = new System.Drawing.Size(75, 23);
-            this.btnregister.TabIndex = 5;
-            this.btnregister.Text = "Register";
-            this.btnregister.UseVisualStyleBackColor = true;
-            this.btnregister.Click += new System.EventHandler(this.btnregister_Click);
-            // 
-            // btnadmin
-            // 
-            this.btnadmin.Location = new System.Drawing.Point(545, 146);
-            this.btnadmin.Name = "btnadmin";
-            this.btnadmin.Size = new System.Drawing.Size(75, 23);
-            this.btnadmin.TabIndex = 6;
-            this.btnadmin.Text = "Admin";
-            this.btnadmin.UseVisualStyleBackColor = true;
-            this.btnadmin.Click += new System.EventHandler(this.btnadmin_Click);
-            // 
-            // btnmember
-            // 
-            this.btnmember.Location = new System.Drawing.Point(545, 198);
-            this.btnmember.Name = "btnmember";
-            this.btnmember.Size = new System.Drawing.Size(75, 23);
-            this.btnmember.TabIndex = 7;
-            this.btnmember.Text = "Member";
-            this.btnmember.UseVisualStyleBackColor = true;
-            this.btnmember.Click += new System.EventHandler(this.btnmember_Click);
-            // 
-            // btnlibrarian
-            // 
-            this.btnlibrarian.Location = new System.Drawing.Point(545, 254);
-            this.btnlibrarian.Name = "btnlibrarian";
-            this.btnlibrarian.Size = new System.Drawing.Size(75, 23);
-            this.btnlibrarian.TabIndex = 8;
-            this.btnlibrarian.Text = "librarian";
-            this.btnlibrarian.UseVisualStyleBackColor = true;
-            this.btnlibrarian.Click += new System.EventHandler(this.btnlibrarian_Click);
-            // 
             // Login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 411);
-            this.Controls.Add(this.btnlibrarian);
-            this.Controls.Add(this.btnmember);
-            this.Controls.Add(this.btnadmin);
-            this.Controls.Add(this.btnregister);
             this.Controls.Add(this.btnlogin);
             this.Controls.Add(this.txtpassword);
             this.Controls.Add(this.txtusername);
@@ -155,10 +107,6 @@
         private System.Windows.Forms.TextBox txtusername;
         private System.Windows.Forms.TextBox txtpassword;
         private System.Windows.Forms.Button btnlogin;
-        private System.Windows.Forms.Button btnregister;
-        private System.Windows.Forms.Button btnadmin;
-        private System.Windows.Forms.Button btnmember;
-        private System.Windows.Forms.Button btnlibrarian;
     }
 }
 

@@ -10,16 +10,18 @@ using System.Windows.Forms;
 
 namespace admin1
 {
-    public partial class Form1 : Form
+    public partial class Manage_Book_Categories : Form
     {
-        public Form1()
+        public Manage_Book_Categories()
         {
             InitializeComponent();
         }
 
-        private void Form1_Load(object sender, EventArgs e)
+        private void btnback_Click(object sender, EventArgs e)
         {
-
+            this.Close();
+            Dashboard frm = new Dashboard();
+            frm.Show();
         }
     }
 }

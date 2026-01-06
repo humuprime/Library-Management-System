@@ -1,6 +1,6 @@
 ﻿namespace admin1
 {
-    partial class Form2
+    partial class addbook
     {
         /// <summary>
         /// Required designer variable.
@@ -37,7 +37,7 @@
             this.txtauthor = new System.Windows.Forms.TextBox();
             this.txtpublisher = new System.Windows.Forms.TextBox();
             this.txtquantity = new System.Windows.Forms.TextBox();
-            this.btnnext = new System.Windows.Forms.Button();
+            this.btnsave = new System.Windows.Forms.Button();
             this.btnback = new System.Windows.Forms.Button();
             this.cmbcategory = new System.Windows.Forms.ComboBox();
             this.SuspendLayout();
@@ -50,6 +50,7 @@
             this.lblbooktitle.Size = new System.Drawing.Size(58, 13);
             this.lblbooktitle.TabIndex = 0;
             this.lblbooktitle.Text = "Book Title:";
+            this.lblbooktitle.Click += new System.EventHandler(this.lblbooktitle_Click);
             // 
             // lblauthor
             // 
@@ -115,15 +116,15 @@
             this.txtquantity.Size = new System.Drawing.Size(100, 20);
             this.txtquantity.TabIndex = 9;
             // 
-            // btnnext
+            // btnsave
             // 
-            this.btnnext.Location = new System.Drawing.Point(182, 356);
-            this.btnnext.Name = "btnnext";
-            this.btnnext.Size = new System.Drawing.Size(75, 23);
-            this.btnnext.TabIndex = 10;
-            this.btnnext.Text = "Next";
-            this.btnnext.UseVisualStyleBackColor = true;
-            this.btnnext.Click += new System.EventHandler(this.btnnext_Click);
+            this.btnsave.Location = new System.Drawing.Point(182, 356);
+            this.btnsave.Name = "btnsave";
+            this.btnsave.Size = new System.Drawing.Size(75, 23);
+            this.btnsave.TabIndex = 10;
+            this.btnsave.Text = "Save";
+            this.btnsave.UseVisualStyleBackColor = true;
+            this.btnsave.Click += new System.EventHandler(this.btnnext_Click);
             // 
             // btnback
             // 
@@ -143,14 +144,14 @@
             this.cmbcategory.Size = new System.Drawing.Size(121, 21);
             this.cmbcategory.TabIndex = 12;
             // 
-            // Form2
+            // addbook
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.cmbcategory);
             this.Controls.Add(this.btnback);
-            this.Controls.Add(this.btnnext);
+            this.Controls.Add(this.btnsave);
             this.Controls.Add(this.txtquantity);
             this.Controls.Add(this.txtpublisher);
             this.Controls.Add(this.txtauthor);
@@ -160,7 +161,7 @@
             this.Controls.Add(this.lblpublisher);
             this.Controls.Add(this.lblauthor);
             this.Controls.Add(this.lblbooktitle);
-            this.Name = "Form2";
+            this.Name = "addbook";
             this.Text = "Add Book";
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -178,7 +179,7 @@
         private System.Windows.Forms.TextBox txtauthor;
         private System.Windows.Forms.TextBox txtpublisher;
         private System.Windows.Forms.TextBox txtquantity;
-        private System.Windows.Forms.Button btnnext;
+        private System.Windows.Forms.Button btnsave;
         private System.Windows.Forms.Button btnback;
         private System.Windows.Forms.ComboBox cmbcategory;
     }

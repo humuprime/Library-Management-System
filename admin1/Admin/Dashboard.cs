@@ -19,18 +19,26 @@ namespace admin1
 
         private void button3_Click(object sender, EventArgs e)
         {
-
+            Delete_Book Delete_Book = new Delete_Book();
+            Delete_Book.ShowDialog();
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-            Form2 addbook = new Form2();
-            addbook.ShowDialog();
+            addbook addbookForm = new addbook();                             
+            addbookForm.Show();
         }
-
+        
         private void btnupdatebook_Click(object sender, EventArgs e)
         {
+            updatebook updatebook = new updatebook();
+            updatebook.ShowDialog();
+        }
 
+        private void btnmanagecategories_Click(object sender, EventArgs e)
+        {
+            Manage_Book_Categories Manage_Book_Categories = new Manage_Book_Categories();
+            Manage_Book_Categories.ShowDialog();
         }
     }
 }
